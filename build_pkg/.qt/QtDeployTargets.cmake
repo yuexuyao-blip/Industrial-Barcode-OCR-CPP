@@ -1,0 +1,2 @@
+set(__QT_DEPLOY_TARGET_barcode_ocr_v2_FILE /Users/yuekuoming/北京印刷学院培训/cpp_qt_version/build_pkg/barcode_ocr_v2.app/Contents/MacOS/barcode_ocr_v2)
+set(__QT_DEPLOY_TARGET_barcode_ocr_v2_TYPE EXECUTABLE)

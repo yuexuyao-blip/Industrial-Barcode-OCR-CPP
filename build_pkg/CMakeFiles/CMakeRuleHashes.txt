@@ -1,0 +1,3 @@
+# Hashes of file build rules.
+f670e47615eca8f91c225d95e5ce0f84 CMakeFiles/barcode_ocr_v2_autogen
+cbc9b1a77a767f4ea8c915bf63a45300 barcode_ocr_v2_autogen/timestamp
